@@ -1,0 +1,81 @@
+:root {
+    --paper-color: #fdfdfd;
+    --line-color: #e0eaf3;
+    --text-color: #2c3e50;
+    --accent-color: #2980b9;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    color: var(--text-color);
+}
+
+.notebook-page {
+    background-color: var(--paper-color);
+    background-image: linear-gradient(var(--line-color) 1px, transparent 1px);
+    background-size: 100% 25px;
+    width: 100%;
+    max-width: 800px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border-left: 40px solid #f8d7da;
+    min-height: 90vh;
+}
+
+h1 {
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 10px;
+}
+
+.input-group {
+    background: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 8px;
+    width: 80px;
+    margin: 0 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.procedure-step {
+    margin: 20px 0;
+    padding: 15px;
+    border-left: 3px solid var(--accent-color);
+    background: rgba(41, 128, 185, 0.05);
+    line-height: 1.8;
+}
+
+.math-block {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    font-size: 1.1em;
+    margin-left: 20px;
+}
+
+.alert {
+    color: #c0392b;
+    font-weight: bold;
+    padding: 10px;
+    border: 1px solid #c0392b;
+    border-radius: 5px;
+}

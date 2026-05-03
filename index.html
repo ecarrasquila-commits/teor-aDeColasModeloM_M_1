@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Teoría de Colas (M/M/1)</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="notebook-page">
+    <h1>Teoría de Colas: Modelo M/M/1</h1>
+
+    <div class="input-group">
+        <label>λ (Llegadas/hora):</label>
+        <input type="number" id="lambda" value="18">
+        <label>μ (Servicio/hora):</label>
+        <input type="number" id="mu" value="25">
+        <button onclick="calcular()">Resolver Paso a Paso</button>
+    </div>
+
+    <div id="resultados">
+        <!-- Aquí se inyectará el procedimiento -->
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
